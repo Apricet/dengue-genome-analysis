@@ -1,0 +1,21 @@
+accession,serotype,role,location,year,genome_length_nt,gc_percent,polyprotein_aa,translation_matches_annotation
+NC_001477.1,DENV-1,reference,,,10735,46.67,3392,True
+NC_001474.2,DENV-2,reference,Thailand,1964,10723,45.82,3391,True
+NC_001475.2,DENV-3,reference,Sri Lanka,,10707,46.71,3390,True
+NC_002640.1,DENV-4,reference,,,10649,47.12,3387,True
+PX297365.1,DENV-1,indonesia_isolate,Indonesia: Jakarta,1985,10734,46.67,3392,True
+KC762638.1,DENV-1,indonesia_isolate,Indonesia: Makassar,2008,10735,46.56,3392,True
+KU509253.1,DENV-1,indonesia_isolate,Indonesia: Bali,2010,10624,46.61,3393,True
+PQ357538.1,DENV-1,indonesia_isolate,Indonesia,2018,10735,46.49,3392,True
+GQ398263.1,DENV-2,indonesia_isolate,Indonesia,1975,10723,45.86,3391,True
+KC762670.1,DENV-2,indonesia_isolate,Indonesia: Makassar,2007,10723,45.89,3391,True
+KC762674.1,DENV-2,indonesia_isolate,Indonesia: Makassar,2008,10723,45.52,3391,True
+QB132118.1,DENV-2,indonesia_isolate,Indonesia: Bali,2020,10723,45.99,3391,True
+OK605763.1,DENV-3,indonesia_isolate,Indonesia,1985,10707,46.84,3390,True
+KC762685.1,DENV-3,indonesia_isolate,Indonesia: Makassar,2008,10707,47.04,3390,True
+KC762691.1,DENV-3,indonesia_isolate,Indonesia: Makassar,2008,10707,46.65,3390,True
+QB246454.1,DENV-3,indonesia_isolate,Indonesia: Bali,2024,10707,46.89,3390,True
+OK605767.1,DENV-4,indonesia_isolate,Indonesia,1976,10648,46.9,3387,True
+KU509288.1,DENV-4,indonesia_isolate,Indonesia: Bali,2010,10500,47.06,3387,True
+OL314741.1,DENV-4,indonesia_isolate,Indonesia,2019,10653,46.88,3387,True
+PQ357326.1,DENV-4,indonesia_isolate,Indonesia,2023,10652,46.97,3387,True
